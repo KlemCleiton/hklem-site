@@ -1188,6 +1188,47 @@ section {
   color: var(--cor-secundaria);
 }
 
+/* --- Ícone técnico (sem foto) --- */
+.icone-tecnico {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, var(--cor-secundaria), #d97706);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 3.5rem;
+  color: white;
+  box-shadow: var(--sombra-grande);
+}
+
+/* --- Placeholders de serviço (sem imagens externas) --- */
+.imagem-placeholder {
+  height: 300px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  color: white;
+  background: #cbd5e1;
+  overflow: hidden;
+}
+
+.imagem-placeholder.servico-preventiva {
+  background: linear-gradient(135deg, #0f172a 0%, #334155 100%);
+}
+.imagem-placeholder.servico-corretiva {
+  background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%);
+}
+.imagem-placeholder.servico-automacao {
+  background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+}
+.imagem-placeholder.servico-nr12 {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
 /* --- Responsivo --- */
 @media (max-width: 992px) {
   .hero h1 {
